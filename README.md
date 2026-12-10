@@ -1,12 +1,12 @@
 # Dorme Bem — V1.8
 
-Atualização focada no HERO.
+Update focused on the HERO.
 
-- Novo hero usando a foto do quarto enviada nesta etapa.
-- Tratamento editorial com o nome DORME BEM em grande escala.
-- Hero sem instrução de “scroll”.
-- Texto mínimo no hero para deixar a fotografia e a marca liderarem a primeira impressão.
-- Demais seções mantidas da V1.7.
+- New hero using the bedroom photo sent in this stage.
+- Editorial treatment with the name DORME BEM at large scale.
+- Hero without a “scroll” instruction.
+- Minimal text in the hero so the photography and the brand lead the first impression.
+- Other sections kept from V1.7.
 
 
 V1.16: mobile-only update — removed the measuring-tape image/background from the custom furniture section so the section has breathing room before the bedroom section. Desktop remains unchanged.
